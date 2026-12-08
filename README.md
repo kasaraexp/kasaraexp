@@ -8,8 +8,9 @@
 
 Открытые CLI-утилиты, JSON/CSV-датасеты и шаблоны для разработчиков **России и Казахстана**: независимое сравнение цен **17 AI API-шлюзов** (обновление каждые 6 часов) и **официальных подписок AI по 50 странам в рублях и тенге**.
 
-- **Веб-версия (Русский / ₽):** [rullm.org](https://rullm.org/) • [Цены API](https://rullm.org/prices/) • [Официальные подписки](https://rullm.org/subscriptions/)
-- **Веб-нұсқа (Қазақша / ₸):** [rullm.org/kk/](https://rullm.org/kk/) • [API бағалары](https://rullm.org/kk/prices/) • [Ресми жазылымдар](https://rullm.org/kk/subscriptions/)
+- **Веб-версия (Русский / ₽):** [rullm.org](https://rullm.org/?utm_source=github&utm_medium=profile) • [Калькулятор токенов](https://rullm.org/calculator/?utm_source=github&utm_medium=profile) • [Цены API](https://rullm.org/prices/?utm_source=github&utm_medium=profile) • [Официальные подписки](https://rullm.org/subscriptions/?utm_source=github&utm_medium=profile)
+- **Веб-нұсқа (Қазақша / ₸):** [rullm.org/kk/](https://rullm.org/kk/?utm_source=github&utm_medium=profile) • [Токен калькуляторы](https://rullm.org/kk/calculator/?utm_source=github&utm_medium=profile) • [API бағалары](https://rullm.org/kk/prices/?utm_source=github&utm_medium=profile) • [Ресми жазылымдар](https://rullm.org/kk/subscriptions/?utm_source=github&utm_medium=profile)
+- **npm CLI (без установки):** `npx rullm-prices --subscriptions chatgpt` • [`npmjs.com/package/rullm-prices`](https://www.npmjs.com/package/rullm-prices)
 
 ---
 
